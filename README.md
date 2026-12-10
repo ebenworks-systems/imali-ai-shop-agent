@@ -24,9 +24,12 @@ Measured on 23 October 2026 with `tools/eval-live.mjs` against the live Token Fa
 | Nemotron 3.5 Super VL | reads an invoice photo into JSON lines | 6 | 2.4 s | $0.00081 |
 | Nemotron 3 Super (to 30 Oct) | answers "what should I restock?", retries a hard message | 6 | 5.5 s | $0.00104 |
 | Nemotron 3.5 Super VL (from 30 Oct, measured 30 Oct) | the same job | 7 | 8.3 s | $0.00158 |
-| Nemotron 3 Ultra | closes the day | 6 | 3.5 s | $0.00325 |
+| Nemotron 3 Ultra (to 11 Dec, measured 23 Oct) | closes the day | 6 | 3.5 s | $0.00325 |
+| Nemotron 3.5 Super VL (from 11 Dec, measured 11 Dec) | closes the day | 20 | 4.1 s | $0.00181 |
 
 Nebius retires Nemotron 3 Super from Token Factory Serverless on 9 November 2026 and names Nemotron 3.5 Super VL as its replacement, at the same price. Since 30 October 2026 Super VL also answers the questions that need thought and takes over a hard message. Measured that day against Nemotron 3 Super on the same checks (18 messages and the demo day, three times each, Tavily switched off in both): Super VL passed 17, 17 and 17 of the 18 messages against 16, 17 and 17, and 8 of the 9 demo-day steps in every run in both arms (Super VL missed only the rate questions, which need Tavily; the Nemotron 3 Super arm also lost one "two expenses" run to a Token Factory timeout); its seven analyst calls took a median 8.3 s at a mean $0.00158 against 5.2 s and $0.00102 over eight, because it writes about twice as many tokens. When Lightning's tool calls were made to fail twice, Super VL answered all 6 tries (4 records as expected; twice it asked how two costs were paid instead of recording them), where Token Factory refused Nemotron 3 Super with an error in 6 of 6.
+
+Nebius retires Nemotron 3 Ultra from Token Factory Serverless on 21 December 2026 and names Nemotron 3.5 Super VL as its replacement, at $0.30 in and $0.90 out per million tokens against $1 and $3. Since 11 December 2026 Super VL also closes the day. Measured that day against Ultra with only the closer changed: 20 closing messages per arm passed all seven checks taken from the closer's prompt in both arms, a Shona closing message called on the closer directly passed 20 of 20 against 18 of 20, and the demo day passed 8 of 9 steps in each of three runs against 8, 6 and 8, with the rate step failing in every arm because Tavily was off. Super VL is slower for this job (a median 4.1 s a call against 3.2 s) and costs less per call ($0.0018 against $0.0039). The runs, the grader and the three-run day results are in `submission/model-migration-2026-12-11/`.
 
 A whole demo day of nine messages cost $0.0095 at Token Factory's list prices. Tavily search took a median 0.7 s and Tavily extract 2.3 s per lookup. With Nemotron 3 Nano as the router, an earlier run of 17 of these messages passed 42 of 51: it answered a credit sale with a question, invented a delivery when the owner paid a supplier, and recorded paraffin as candles. Nemotron 3.5 Lightning, at the same price, passed those, and became the router.
 
@@ -36,7 +39,7 @@ A whole demo day of nine messages cost $0.0095 at Token Factory's list prices. T
 
 ### NVIDIA Nemotron: each job on the model that fits it
 
-Lightning reads every message, so it has to be fast and cheap: 30B parameters with 3B active, built for tool calls, with reasoning switched off (`chat_template_kwargs: {"enable_thinking": false}`). Super VL reads photos, and since 30 October also gets the questions that need thought, with the whole book and a week of sales, and takes over a message when Lightning's tool calls fail twice. Ultra runs once a day to close the books. The page shows, for every message, which model ran, how long it took, how many tokens it used and what it cost.
+Lightning reads every message, so it has to be fast and cheap: 30B parameters with 3B active, built for tool calls, with reasoning switched off (`chat_template_kwargs: {"enable_thinking": false}`). Super VL reads photos, and since 30 October also gets the questions that need thought, with the whole book and a week of sales, and takes over a message when Lightning's tool calls fail twice. Since 11 December Super VL also closes the books once a day, which Nemotron 3 Ultra did before. The page shows, for every message, which model ran, how long it took, how many tokens it used and what it cost.
 
 ### The model proposes, code checks, the owner confirms
 

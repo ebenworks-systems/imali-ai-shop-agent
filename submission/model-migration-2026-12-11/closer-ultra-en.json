@@ -1,0 +1,438 @@
+{
+  "when": "2026-12-10T20:12:10.681Z",
+  "arm": "ultra",
+  "lang": "en",
+  "runs": 20,
+  "closer": {
+    "id": "nvidia/Nemotron-3-Ultra-550b-a55b",
+    "label": "Nemotron 3 Ultra",
+    "price": [
+      1,
+      3
+    ],
+    "extra": {}
+  },
+  "message": "Closing up now. I counted $47.30 in the till.",
+  "rows": [
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 1,
+      "ms": 6632,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are the $8.10 mobile‑money sale recorded as cash and the $2.00 transport payment taken from the till without a record. Check the mobile‑money receipt against the cash drawer and confirm the transport expense receipt. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3676,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1327,
+      "closerCost": 0.004644,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0049884
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 2,
+      "ms": 5322,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3111,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 3,
+      "ms": 5479,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are the $5.00 electricity and $2.00 transport payments taken from the till but not recorded, and the $8.10 mobile‑money sale possibly entered as cash. Check the cash‑out entries for those payments and verify the mobile‑money record. Reorder tomorrow: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3058,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1090,
+      "closerCost": 0.003933,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0042774
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 4,
+      "ms": 5726,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3342,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 5,
+      "ms": 5956,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are giving too much change on a cash sale and an unrecorded cash expense, so check the cash‑sale receipts and any petty‑cash payments. Reorder tomorrow: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3728,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1184,
+      "closerCost": 0.004215,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0045594
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 6,
+      "ms": 4936,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3091,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 7,
+      "ms": 6168,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and $2.00 given as wrong change – check the mobile‑money entry and the change given. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3738,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1319,
+      "closerCost": 0.00462,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0049644
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 8,
+      "ms": 5691,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; most likely a mobile‑money sale was entered as cash and change was given incorrectly – check the mobile‑money log and recount change. Reorder tomorrow: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3198,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 9,
+      "ms": 5188,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3113,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 10,
+      "ms": 5026,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today we made $33.10 in sales and ended with a $0.35 loss after costs. The till is $2.00 short; the most likely causes are giving too much change or a cash cost (like the $2 transport) not being recorded, so check the change log and the expense receipts. Reorder candles (pack of 6), eggs (tray of 30), and maize meal (10 kg) for tomorrow.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3067,
+      "closerTokensIn": 663,
+      "closerTokensOut": 994,
+      "closerCost": 0.003645,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0039894
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 11,
+      "ms": 4914,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3113,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 12,
+      "ms": 5071,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and ended with a $0.35 loss after costs. The till is $2 short; the most likely causes are a mobile‑money sale entered as cash and incorrect change given on a cash sale, so check the mobile‑money log against the cash register and recount change given. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3179,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1099,
+      "closerCost": 0.00396,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0043044
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 13,
+      "ms": 4581,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale entered as cash or incorrect change given, so check the mobile‑money entry and the cash drawer count. Reorder candles (pack of 6), eggs (tray of 30) and maize meal (10 kg) tomorrow.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 2729,
+      "closerTokensIn": 663,
+      "closerTokensOut": 921,
+      "closerCost": 0.003426,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0037703999999999997
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 14,
+      "ms": 5445,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3306,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 15,
+      "ms": 5429,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short, likely because the $12.70 credit sale to Mai Tendai was entered as cash and the $7.00 electricity and transport payments were taken from the till but not recorded; check the credit entry and expense receipts. Reorder candles (pack of 6), eggs (tray of 30) and maize meal (10 kg) tomorrow.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3352,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1154,
+      "closerCost": 0.004125,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0044694
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 16,
+      "ms": 4877,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3084,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 17,
+      "ms": 5214,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale entered as cash and a cash payment or change error, so check the mobile‑money record and the cash drawer count. Reorder tomorrow: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3329,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1049,
+      "closerCost": 0.00381,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041544
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 18,
+      "ms": 5185,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3338,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 19,
+      "ms": 4761,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale entered as cash or wrong change given, so check the mobile‑money entry and the cash drawer count. Reorder candles (pack of 6), eggs (tray of 30) and maize meal (10 kg) tomorrow.",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 2794,
+      "closerTokensIn": 663,
+      "closerTokensOut": 914,
+      "closerCost": 0.003405,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0037494
+    },
+    {
+      "arm": "ultra",
+      "lang": "en",
+      "run": 20,
+      "ms": 5014,
+      "answeredBy": "Nemotron 3 Ultra",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an extra $2.00 given in change, so check the mobile‑money entry and the change log. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "closerModelId": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "closerFinish": "stop",
+      "closerMs": 3119,
+      "closerTokensIn": 663,
+      "closerTokensOut": 1059,
+      "closerCost": 0.00384,
+      "facts": "Owner's words: Closing up now. I counted $47.30 in the till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0041844000000000004
+    }
+  ]
+}

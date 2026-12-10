@@ -1,0 +1,546 @@
+{
+  "books": {
+    "version": 1,
+    "shop": {
+      "name": "Rudo's Corner Shop",
+      "place": "Harare",
+      "owner": "Rudo",
+      "currency": "USD"
+    },
+    "today": "2026-10-23",
+    "items": {
+      "bread": {
+        "id": "bread",
+        "name": "Bread loaf",
+        "unit": "loaf",
+        "aliases": [
+          "bread",
+          "chingwa",
+          "isinkwa",
+          "loaf",
+          "loaves"
+        ],
+        "price": 110,
+        "cost": 85,
+        "reorderAt": 6
+      },
+      "cooking-oil-2l": {
+        "id": "cooking-oil-2l",
+        "name": "Cooking oil 2 L",
+        "unit": "bottle",
+        "aliases": [
+          "cooking oil",
+          "oil",
+          "mafuta",
+          "amafutha"
+        ],
+        "price": 450,
+        "cost": 360,
+        "reorderAt": 4
+      },
+      "sugar-2kg": {
+        "id": "sugar-2kg",
+        "name": "Sugar 2 kg",
+        "unit": "pack",
+        "aliases": [
+          "sugar",
+          "shuga",
+          "ushukela"
+        ],
+        "price": 260,
+        "cost": 205,
+        "reorderAt": 5
+      },
+      "maize-meal-10kg": {
+        "id": "maize-meal-10kg",
+        "name": "Maize meal 10 kg",
+        "unit": "bag",
+        "aliases": [
+          "maize meal",
+          "mealie meal",
+          "upfu",
+          "impuphu",
+          "mealiemeal"
+        ],
+        "price": 750,
+        "cost": 620,
+        "reorderAt": 3
+      },
+      "rice-2kg": {
+        "id": "rice-2kg",
+        "name": "Rice 2 kg",
+        "unit": "pack",
+        "aliases": [
+          "rice",
+          "mupunga",
+          "irayisi"
+        ],
+        "price": 280,
+        "cost": 220,
+        "reorderAt": 4
+      },
+      "eggs-tray": {
+        "id": "eggs-tray",
+        "name": "Eggs, tray of 30",
+        "unit": "tray",
+        "aliases": [
+          "eggs",
+          "egg tray",
+          "mazai",
+          "amaqanda"
+        ],
+        "price": 550,
+        "cost": 440,
+        "reorderAt": 2
+      },
+      "milk-1l": {
+        "id": "milk-1l",
+        "name": "Fresh milk 1 L",
+        "unit": "carton",
+        "aliases": [
+          "milk",
+          "mukaka",
+          "uchago"
+        ],
+        "price": 130,
+        "cost": 100,
+        "reorderAt": 4
+      },
+      "salt-1kg": {
+        "id": "salt-1kg",
+        "name": "Salt 1 kg",
+        "unit": "pack",
+        "aliases": [
+          "salt",
+          "munyu",
+          "itshwayi"
+        ],
+        "price": 60,
+        "cost": 40,
+        "reorderAt": 5
+      },
+      "soap-bar": {
+        "id": "soap-bar",
+        "name": "Bath soap",
+        "unit": "bar",
+        "aliases": [
+          "soap",
+          "sipo",
+          "insipho"
+        ],
+        "price": 80,
+        "cost": 55,
+        "reorderAt": 6
+      },
+      "matches": {
+        "id": "matches",
+        "name": "Matches, box of 10",
+        "unit": "box",
+        "aliases": [
+          "matches",
+          "machisi",
+          "umentshisi"
+        ],
+        "price": 50,
+        "cost": 35,
+        "reorderAt": 4
+      },
+      "candles-6": {
+        "id": "candles-6",
+        "name": "Candles, pack of 6",
+        "unit": "pack",
+        "aliases": [
+          "candles",
+          "makenduru",
+          "amakhandlela"
+        ],
+        "price": 120,
+        "cost": 90,
+        "reorderAt": 3
+      },
+      "soft-drink-2l": {
+        "id": "soft-drink-2l",
+        "name": "Soft drink 2 L",
+        "unit": "bottle",
+        "aliases": [
+          "soft drink",
+          "cool drink",
+          "soda",
+          "fizzy"
+        ],
+        "price": 180,
+        "cost": 130,
+        "reorderAt": 4
+      },
+      "peanut-butter-375-g": {
+        "id": "peanut-butter-375-g",
+        "name": "Peanut butter 375 g",
+        "unit": "each",
+        "aliases": [],
+        "price": null,
+        "cost": 185,
+        "reorderAt": 2
+      }
+    },
+    "pastWeek": {
+      "bread": 70,
+      "cooking-oil-2l": 14,
+      "sugar-2kg": 18,
+      "maize-meal-10kg": 9,
+      "rice-2kg": 3,
+      "eggs-tray": 6,
+      "milk-1l": 30,
+      "salt-1kg": 2,
+      "soap-bar": 16,
+      "matches": 10,
+      "candles-6": 9,
+      "soft-drink-2l": 5
+    },
+    "customers": [
+      {
+        "name": "Baba Farai"
+      },
+      {
+        "name": "Mai Tendai"
+      }
+    ],
+    "suppliers": [
+      {
+        "name": "Kudzai Wholesale"
+      }
+    ],
+    "journal": [
+      {
+        "id": "opening",
+        "at": "2026-10-23T06:00:00.000Z",
+        "kind": "opening",
+        "memo": "Opening balances: till float, stock on the shelves, Baba Farai's tab",
+        "lines": [
+          {
+            "account": "cash",
+            "debit": 4000
+          },
+          {
+            "account": "mobile",
+            "debit": 1250
+          },
+          {
+            "account": "stock",
+            "debit": 18530
+          },
+          {
+            "account": "debtors",
+            "debit": 400,
+            "party": "Baba Farai"
+          },
+          {
+            "account": "capital",
+            "credit": 24180
+          }
+        ],
+        "stock": [
+          {
+            "item": "bread",
+            "qty": 18,
+            "unitCost": 85
+          },
+          {
+            "item": "cooking-oil-2l",
+            "qty": 9,
+            "unitCost": 360
+          },
+          {
+            "item": "sugar-2kg",
+            "qty": 14,
+            "unitCost": 205
+          },
+          {
+            "item": "maize-meal-10kg",
+            "qty": 4,
+            "unitCost": 620
+          },
+          {
+            "item": "rice-2kg",
+            "qty": 10,
+            "unitCost": 220
+          },
+          {
+            "item": "eggs-tray",
+            "qty": 3,
+            "unitCost": 440
+          },
+          {
+            "item": "milk-1l",
+            "qty": 12,
+            "unitCost": 100
+          },
+          {
+            "item": "salt-1kg",
+            "qty": 15,
+            "unitCost": 40
+          },
+          {
+            "item": "soap-bar",
+            "qty": 20,
+            "unitCost": 55
+          },
+          {
+            "item": "matches",
+            "qty": 12,
+            "unitCost": 35
+          },
+          {
+            "item": "candles-6",
+            "qty": 3,
+            "unitCost": 90
+          },
+          {
+            "item": "soft-drink-2l",
+            "qty": 10,
+            "unitCost": 130
+          }
+        ]
+      },
+      {
+        "id": "sa-mxhzqgis-y1nv5",
+        "at": "2026-10-23T09:00:00.000Z",
+        "kind": "sale",
+        "memo": "Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash",
+        "lines": [
+          {
+            "account": "cash",
+            "debit": 1230
+          },
+          {
+            "account": "sales",
+            "credit": 1230
+          },
+          {
+            "account": "cogs",
+            "debit": 975
+          },
+          {
+            "account": "stock",
+            "credit": 975
+          }
+        ],
+        "stock": [
+          {
+            "item": "bread",
+            "qty": -3
+          },
+          {
+            "item": "cooking-oil-2l",
+            "qty": -2
+          }
+        ],
+        "amount": 1230,
+        "method": "cash"
+      },
+      {
+        "id": "sa-mxhzqhzk-7e913",
+        "at": "2026-10-23T09:20:00.000Z",
+        "kind": "sale",
+        "memo": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money",
+        "lines": [
+          {
+            "account": "mobile",
+            "debit": 810
+          },
+          {
+            "account": "sales",
+            "credit": 810
+          },
+          {
+            "account": "cogs",
+            "debit": 640
+          },
+          {
+            "account": "stock",
+            "credit": 640
+          }
+        ],
+        "stock": [
+          {
+            "item": "eggs-tray",
+            "qty": -1
+          },
+          {
+            "item": "milk-1l",
+            "qty": -2
+          }
+        ],
+        "amount": 810,
+        "method": "mobile"
+      },
+      {
+        "id": "sa-mxhzqjfb-nd8c4",
+        "at": "2026-10-23T09:40:00.000Z",
+        "kind": "sale",
+        "memo": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai",
+        "lines": [
+          {
+            "account": "debtors",
+            "debit": 1270,
+            "party": "Mai Tendai"
+          },
+          {
+            "account": "sales",
+            "credit": 1270
+          },
+          {
+            "account": "cogs",
+            "debit": 1030
+          },
+          {
+            "account": "stock",
+            "credit": 1030
+          }
+        ],
+        "stock": [
+          {
+            "item": "sugar-2kg",
+            "qty": -2
+          },
+          {
+            "item": "maize-meal-10kg",
+            "qty": -1
+          }
+        ],
+        "amount": 1270,
+        "method": "credit",
+        "party": "Mai Tendai"
+      },
+      {
+        "id": "st-mxhzqmpj-qqam8",
+        "at": "2026-10-23T10:00:00.000Z",
+        "kind": "stock-in",
+        "memo": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale",
+        "lines": [
+          {
+            "account": "stock",
+            "debit": 8850
+          },
+          {
+            "account": "creditors",
+            "credit": 8850,
+            "party": "Kudzai Wholesale"
+          }
+        ],
+        "stock": [
+          {
+            "item": "cooking-oil-2l",
+            "qty": 12,
+            "unitCost": 360
+          },
+          {
+            "item": "sugar-2kg",
+            "qty": 10,
+            "unitCost": 210
+          },
+          {
+            "item": "soap-bar",
+            "qty": 24,
+            "unitCost": 55
+          },
+          {
+            "item": "peanut-butter-375-g",
+            "qty": 6,
+            "unitCost": 185
+          }
+        ],
+        "amount": 8850,
+        "method": "credit",
+        "party": "Kudzai Wholesale"
+      },
+      {
+        "id": "ex-mxhzqo3d-hu8bn",
+        "at": "2026-10-23T10:20:00.000Z",
+        "kind": "expense",
+        "memo": "Paid $5.00 for electricity",
+        "lines": [
+          {
+            "account": "expenses",
+            "debit": 500,
+            "party": "Electricity"
+          },
+          {
+            "account": "cash",
+            "credit": 500
+          }
+        ],
+        "stock": [],
+        "amount": 500,
+        "method": "cash"
+      },
+      {
+        "id": "ex-mxhzqo3d-lskw4",
+        "at": "2026-10-23T10:20:00.000Z",
+        "kind": "expense",
+        "memo": "Paid $2.00 for transport",
+        "lines": [
+          {
+            "account": "expenses",
+            "debit": 200,
+            "party": "Transport"
+          },
+          {
+            "account": "cash",
+            "credit": 200
+          }
+        ],
+        "stock": [],
+        "amount": 200,
+        "method": "cash"
+      },
+      {
+        "id": "cu-mxhzqpk4-4eijp",
+        "at": "2026-10-23T10:40:00.000Z",
+        "kind": "customer-payment",
+        "memo": "Baba Farai paid $4.00 in cash",
+        "lines": [
+          {
+            "account": "cash",
+            "debit": 400
+          },
+          {
+            "account": "debtors",
+            "credit": 400,
+            "party": "Baba Farai"
+          }
+        ],
+        "stock": [],
+        "amount": 400,
+        "method": "cash",
+        "party": "Baba Farai"
+      }
+    ]
+  },
+  "history": [
+    {
+      "role": "user",
+      "content": "Kudzai Wholesale just delivered this. I will pay them on Friday."
+    },
+    {
+      "role": "assistant",
+      "content": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale, $88.50. Sugar 2 kg cost $2.10 this time, up from $2.05. Peanut butter 375 g is new to your stock list. Tell me what you will sell it for. Tap Record to add it."
+    },
+    {
+      "role": "user",
+      "content": "Paid $5 for electricity and $2 transport to town"
+    },
+    {
+      "role": "assistant",
+      "content": "Recorded $5 electricity and $2 transport, both cash."
+    },
+    {
+      "role": "user",
+      "content": "Baba Farai paid back his $4 in cash"
+    },
+    {
+      "role": "assistant",
+      "content": "Baba Farai paid $4 cash. Tap Record to add it."
+    }
+  ],
+  "cashCents": 4930
+}

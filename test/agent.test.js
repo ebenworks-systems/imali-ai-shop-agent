@@ -76,10 +76,11 @@ test("a question that needs thought goes to the analyst model with the whole boo
   assert.match(asked[1].messages[1].content, /units_sold_last_7_days/);
 });
 
-test("closing the day counts the till in code and hands the review to Nemotron 3 Ultra", async () => {
+test("closing the day counts the till in code and hands the review to the closer", async () => {
   const { chat, asked } = scripted({ tool_calls: [call("close_day", { counted_cash: 38 })] }, "A quiet day. The till is $2.00 short.");
   const out = await runAgent({ chat, models: MODELS, books: books(), message: "Closing up, I counted $38", now: NOW });
-  assert.equal(out.answeredBy, "Nemotron 3 Ultra");
+  assert.equal(out.answeredBy, MODELS.closer.label);
+  assert.equal(asked[1].purpose, "closer");
   assert.deepEqual(out.till, { expected: 4000, counted: 3800, diff: -200 });
   assert.equal(out.proposals[0].tool, "close_day");
   assert.match(asked[1].messages[1].content, /"result":"short"/);
@@ -134,7 +135,7 @@ test("the day is closed only with a count the owner gave, never one the model to
   const out = await runAgent({ chat, models: MODELS, books: books(), message: "Took $10 from the till for the kids' lunch money", now: NOW });
   assert.equal(out.answeredBy, undefined);
   assert.deepEqual(out.proposals.map((p) => p.tool), ["record_owner_withdrawal"]);
-  assert.ok(!asked.some((a) => a.model.label === "Nemotron 3 Ultra"));
+  assert.ok(!asked.some((a) => a.purpose === "closer"));
   assert.match(asked[1].messages.at(-1).content, /no counted cash/);
 });
 

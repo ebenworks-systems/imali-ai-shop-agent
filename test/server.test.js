@@ -152,7 +152,7 @@ test("the durable store speaks Upstash's REST pipeline, and a failing store clos
 
 test("costs use the catalogue's list prices and models can be swapped by environment", () => {
   assert.equal(costOf(MODELS.router, { prompt_tokens: 1_000_000, completion_tokens: 1_000_000 }), 0.3);
-  assert.equal(costOf(MODELS.closer, { prompt_tokens: 2000, completion_tokens: 500 }).toFixed(4), "0.0035");
+  assert.equal(costOf(MODELS.closer, { prompt_tokens: 2000, completion_tokens: 500 }).toFixed(5), "0.00105");
   assert.equal(modelsFromEnv({ NEBIUS_ROUTER_MODEL: "nvidia/Nemotron-3_5-Lightning" }).router.id, "nvidia/Nemotron-3_5-Lightning");
 });
 

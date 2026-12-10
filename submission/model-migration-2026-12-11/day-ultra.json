@@ -1,0 +1,938 @@
+{
+  "summary": {
+    "when": "2026-12-10T20:17:37.397Z",
+    "mode": "day",
+    "provider": "Nebius Token Factory",
+    "models": {
+      "router": "nvidia/Nemotron-3_5-Lightning",
+      "vision": "nvidia/Nemotron-3.5-Super-VL",
+      "analyst": "nvidia/Nemotron-3.5-Super-VL",
+      "closer": "nvidia/Nemotron-3-Ultra-550b-a55b"
+    },
+    "runs": 3,
+    "steps": 9,
+    "passed": 22,
+    "total": 27,
+    "medianMs": 2287,
+    "totalCost": 0.029413219999999997,
+    "perModel": {
+      "Nemotron 3.5 Lightning (router)": {
+        "calls": 27,
+        "medianMs": 2186,
+        "p90Ms": 2429,
+        "meanTokensIn": 3905,
+        "meanTokensOut": 450,
+        "meanCost": 0.0003422933333333333
+      },
+      "Nemotron 3.5 Super VL (photo reader)": {
+        "calls": 3,
+        "medianMs": 2182,
+        "p90Ms": 2296,
+        "meanTokensIn": 2054,
+        "meanTokensOut": 291,
+        "meanCost": 0.0008781
+      },
+      "Nemotron 3.5 Super VL (analyst)": {
+        "calls": 4,
+        "medianMs": 3083,
+        "p90Ms": 3193,
+        "meanTokensIn": 1535,
+        "meanTokensOut": 1183,
+        "meanCost": 0.0015255
+      },
+      "Nemotron 3 Ultra (closer)": {
+        "calls": 3,
+        "medianMs": 3059,
+        "p90Ms": 3651,
+        "meanTokensIn": 685,
+        "meanTokensOut": 1042,
+        "meanCost": 0.0038116666666666668
+      }
+    }
+  },
+  "results": [
+    {
+      "run": 1,
+      "name": "day: cash sale",
+      "pass": true,
+      "ms": 2501,
+      "cost": 0.00032574000000000004,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2481,
+          "tokensIn": 3629,
+          "tokensOut": 450,
+          "cost": 0.00032574000000000004
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 3 bread and 2 cooking oil for cash.",
+      "proposals": [
+        {
+          "summary": "Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash",
+          "amount": 1230,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "name": "day: Shona sale",
+      "pass": true,
+      "ms": 1814,
+      "cost": 0.00033072,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1812,
+          "tokensIn": 3712,
+          "tokensOut": 450,
+          "cost": 0.00033072
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money, $8.10. Eggs, tray of 30 is down to 2. Time to reorder. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money",
+          "amount": 810,
+          "warnings": [
+            "Eggs, tray of 30 is down to 2. Time to reorder."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "name": "day: credit sale",
+      "pass": true,
+      "ms": 1838,
+      "cost": 0.00033491999999999994,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1836,
+          "tokensIn": 3782,
+          "tokensOut": 450,
+          "cost": 0.00033491999999999994
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai, $12.70. Maize meal 10 kg is down to 3. Time to reorder. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai",
+          "amount": 1270,
+          "warnings": [
+            "Maize meal 10 kg is down to 3. Time to reorder."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "name": "day: invoice photo",
+      "pass": true,
+      "ms": 4117,
+      "cost": 0.00123216,
+      "models": [
+        "Nemotron 3.5 Super VL (photo reader)",
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "photo reader",
+          "ms": 2182,
+          "tokensIn": 2054,
+          "tokensOut": 291,
+          "cost": 0.0008780999999999999
+        },
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1931,
+          "tokensIn": 4101,
+          "tokensOut": 450,
+          "cost": 0.00035406
+        }
+      ],
+      "escalated": false,
+      "reply": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale, $88.50. Sugar 2 kg cost $2.10 this time, up from $2.05. Peanut butter 375 g is new to your stock list. Tell me what you will sell it for. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale",
+          "amount": 8850,
+          "warnings": [
+            "Sugar 2 kg cost $2.10 this time, up from $2.05.",
+            "Peanut butter 375 g is new to your stock list. Tell me what you will sell it for."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "name": "day: paid in ZiG",
+      "pass": false,
+      "ms": 1830,
+      "cost": 0.00035172000000000003,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1826,
+          "tokensIn": 4062,
+          "tokensOut": 450,
+          "cost": 0.00035172000000000003
+        }
+      ],
+      "escalated": false,
+      "reply": "Live exchange rates are switched off on this copy (no TAVILY_API_KEY).",
+      "proposals": []
+    },
+    {
+      "run": 1,
+      "name": "day: two costs",
+      "pass": true,
+      "ms": 1815,
+      "cost": 0.00034872,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1813,
+          "tokensIn": 4012,
+          "tokensOut": 450,
+          "cost": 0.00034872
+        }
+      ],
+      "escalated": false,
+      "reply": "Recorded $5 electricity and $2 transport. Tap Record to save.",
+      "proposals": [
+        {
+          "summary": "Paid $5.00 for electricity",
+          "amount": 500,
+          "warnings": []
+        },
+        {
+          "summary": "Paid $2.00 for transport",
+          "amount": 200,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "name": "day: customer pays back",
+      "pass": true,
+      "ms": 1810,
+      "cost": 0.00034548,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1808,
+          "tokensIn": 3958,
+          "tokensOut": 450,
+          "cost": 0.00034548
+        }
+      ],
+      "escalated": false,
+      "reply": "Baba Farai paid $4 cash. Tap Record to save.",
+      "proposals": [
+        {
+          "summary": "Baba Farai paid $4.00 in cash",
+          "amount": 400,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "name": "day: restock question",
+      "pass": true,
+      "ms": 5090,
+      "cost": 0.00213762,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3.5 Super VL (analyst)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1896,
+          "tokensIn": 3847,
+          "tokensOut": 450,
+          "cost": 0.00033882
+        },
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "analyst",
+          "ms": 3193,
+          "tokensIn": 1541,
+          "tokensOut": 1485,
+          "cost": 0.0017988
+        }
+      ],
+      "escalated": false,
+      "reply": "Restock Maize meal 10 kg because only 3 are left and the reorder point is 3. Restock Eggs, tray of 30 because only 2 are left and the reorder point is 2. Restock Candles, pack of 6 because only 3 are left and the reorder point is 3. Slow sellers are Salt 1 kg with 2 sold in seven days, Rice 2 kg with 3 sold, and Soft drink 2 L with 5 sold. Consider ordering less of these next time.",
+      "proposals": []
+    },
+    {
+      "run": 1,
+      "name": "day: close",
+      "pass": true,
+      "ms": 4678,
+      "cost": 0.0039237000000000005,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3 Ultra (closer)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1836,
+          "tokensIn": 3945,
+          "tokensOut": 450,
+          "cost": 0.0003447
+        },
+        {
+          "model": "Nemotron 3 Ultra",
+          "role": "closer",
+          "ms": 2838,
+          "tokensIn": 663,
+          "tokensOut": 972,
+          "cost": 0.003579
+        }
+      ],
+      "escalated": false,
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an expense paid from the till but not logged, so check the mobile‑money entries and cash‑out records. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "proposals": [
+        {
+          "summary": "Till count $47.30: short by $2.00",
+          "amount": 200,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: cash sale",
+      "pass": true,
+      "ms": 1837,
+      "cost": 0.00032574000000000004,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1836,
+          "tokensIn": 3629,
+          "tokensOut": 450,
+          "cost": 0.00032574000000000004
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 3 bread and 2 cooking oil for cash.",
+      "proposals": [
+        {
+          "summary": "Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash",
+          "amount": 1230,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: Shona sale",
+      "pass": true,
+      "ms": 2170,
+      "cost": 0.00033072,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2168,
+          "tokensIn": 3712,
+          "tokensOut": 450,
+          "cost": 0.00033072
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money, $8.10. Eggs, tray of 30 is down to 2. Time to reorder. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money",
+          "amount": 810,
+          "warnings": [
+            "Eggs, tray of 30 is down to 2. Time to reorder."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: credit sale",
+      "pass": true,
+      "ms": 2339,
+      "cost": 0.00033491999999999994,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2339,
+          "tokensIn": 3782,
+          "tokensOut": 450,
+          "cost": 0.00033491999999999994
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai, $12.70. Maize meal 10 kg is down to 3. Time to reorder. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai",
+          "amount": 1270,
+          "warnings": [
+            "Maize meal 10 kg is down to 3. Time to reorder."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: invoice photo",
+      "pass": true,
+      "ms": 4100,
+      "cost": 0.00123216,
+      "models": [
+        "Nemotron 3.5 Super VL (photo reader)",
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "photo reader",
+          "ms": 2177,
+          "tokensIn": 2054,
+          "tokensOut": 291,
+          "cost": 0.0008780999999999999
+        },
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 1922,
+          "tokensIn": 4101,
+          "tokensOut": 450,
+          "cost": 0.00035406
+        }
+      ],
+      "escalated": false,
+      "reply": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale, $88.50. Sugar 2 kg cost $2.10 this time, up from $2.05. Peanut butter 375 g is new to your stock list. Tell me what you will sell it for. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale",
+          "amount": 8850,
+          "warnings": [
+            "Sugar 2 kg cost $2.10 this time, up from $2.05.",
+            "Peanut butter 375 g is new to your stock list. Tell me what you will sell it for."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: paid in ZiG",
+      "pass": false,
+      "ms": 4977,
+      "cost": 0.00168672,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3.5 Super VL (analyst)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2239,
+          "tokensIn": 4062,
+          "tokensOut": 450,
+          "cost": 0.00035172000000000003
+        },
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "analyst",
+          "ms": 2738,
+          "tokensIn": 1453,
+          "tokensOut": 999,
+          "cost": 0.001335
+        }
+      ],
+      "escalated": false,
+      "reply": "Restock Maize meal 10 kg first. It has 3 in stock, exactly at its reorder level of 3. It sold 10 units in the last 7 days, more than eggs (7) and candles (9) among items needing restock. It earns 1.30 USD profit per bag (sell 7.50, cost 6.20), higher than eggs at 1.10 and candles at 0.30. So it moves fastest and brings the best return.",
+      "proposals": []
+    },
+    {
+      "run": 2,
+      "name": "day: two costs",
+      "pass": false,
+      "ms": 2287,
+      "cost": 0.00035448,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2285,
+          "tokensIn": 4108,
+          "tokensOut": 450,
+          "cost": 0.00035448
+        }
+      ],
+      "escalated": false,
+      "reply": "Recorded $5 electricity and $2 transport expenses. Tap Record to save.",
+      "proposals": [
+        {
+          "summary": "Paid $5.00 for electricity",
+          "amount": 500,
+          "warnings": []
+        },
+        {
+          "summary": "Paid $2.00 for transport",
+          "amount": 200,
+          "warnings": []
+        },
+        {
+          "summary": "You took $5.00 for yourself (electricity)",
+          "amount": 500,
+          "warnings": []
+        },
+        {
+          "summary": "You took $2.00 for yourself (transport)",
+          "amount": 200,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: customer pays back",
+      "pass": true,
+      "ms": 2219,
+      "cost": 0.0003513,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2219,
+          "tokensIn": 4055,
+          "tokensOut": 450,
+          "cost": 0.0003513
+        }
+      ],
+      "escalated": false,
+      "reply": "Baba Farai paid $4 cash. Tap Record to save.",
+      "proposals": [
+        {
+          "summary": "Baba Farai paid $4.00 in cash",
+          "amount": 400,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "day: restock question",
+      "pass": true,
+      "ms": 4536,
+      "cost": 0.0015635400000000002,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3.5 Super VL (analyst)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2198,
+          "tokensIn": 3944,
+          "tokensOut": 450,
+          "cost": 0.00034464
+        },
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "analyst",
+          "ms": 2338,
+          "tokensIn": 1606,
+          "tokensOut": 819,
+          "cost": 0.0012189000000000002
+        }
+      ],
+      "escalated": false,
+      "reply": "Restock Maize meal 10 kg because only 3 are left and the reorder point is 3. Restock Eggs, tray of 30 because only 2 are left and the reorder point is 2. Restock Candles, pack of 6 because only 3 are left and the reorder point is 3. Slow sellers last 7 days are Salt 1 kg with 2 sold, Rice 2 kg with 3 sold, and Soft drink 2 L with 5 sold. Consider ordering less of these next time.",
+      "proposals": []
+    },
+    {
+      "run": 2,
+      "name": "day: close",
+      "pass": false,
+      "ms": 5828,
+      "cost": 0.0046218200000000004,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3 Ultra (closer)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2177,
+          "tokensIn": 3947,
+          "tokensOut": 450,
+          "cost": 0.00034481999999999997
+        },
+        {
+          "model": "Nemotron 3 Ultra",
+          "role": "closer",
+          "ms": 3651,
+          "tokensIn": 728,
+          "tokensOut": 1183,
+          "cost": 0.004277
+        }
+      ],
+      "escalated": false,
+      "reply": "Today you sold $33.10 and after $7.00 running costs the profit after costs was -$0.35. The till is $5.00 over, likely because the electricity payment and the transport payment were each recorded twice; check the cash outflows for those two items. Reorder candles (pack of 6), eggs (tray of 30), and maize meal (10 kg) tomorrow.",
+      "proposals": [
+        {
+          "summary": "Till count $47.30: over by $5.00",
+          "amount": 500,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: cash sale",
+      "pass": true,
+      "ms": 2429,
+      "cost": 0.00032574000000000004,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2429,
+          "tokensIn": 3629,
+          "tokensOut": 450,
+          "cost": 0.00032574000000000004
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 3 bread and 2 cooking oil for cash.",
+      "proposals": [
+        {
+          "summary": "Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash",
+          "amount": 1230,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: Shona sale",
+      "pass": true,
+      "ms": 2273,
+      "cost": 0.00033072,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2273,
+          "tokensIn": 3712,
+          "tokensOut": 450,
+          "cost": 0.00033072
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money, $8.10. Eggs, tray of 30 is down to 2. Time to reorder. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money",
+          "amount": 810,
+          "warnings": [
+            "Eggs, tray of 30 is down to 2. Time to reorder."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: credit sale",
+      "pass": true,
+      "ms": 2184,
+      "cost": 0.00033491999999999994,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2182,
+          "tokensIn": 3782,
+          "tokensOut": 450,
+          "cost": 0.00033491999999999994
+        }
+      ],
+      "escalated": false,
+      "reply": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai, $12.70. Maize meal 10 kg is down to 3. Time to reorder. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai",
+          "amount": 1270,
+          "warnings": [
+            "Maize meal 10 kg is down to 3. Time to reorder."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: invoice photo",
+      "pass": true,
+      "ms": 5423,
+      "cost": 0.00123216,
+      "models": [
+        "Nemotron 3.5 Super VL (photo reader)",
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "photo reader",
+          "ms": 2296,
+          "tokensIn": 2054,
+          "tokensOut": 291,
+          "cost": 0.0008780999999999999
+        },
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 3127,
+          "tokensIn": 4101,
+          "tokensOut": 450,
+          "cost": 0.00035406
+        }
+      ],
+      "escalated": false,
+      "reply": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale, $88.50. Sugar 2 kg cost $2.10 this time, up from $2.05. Peanut butter 375 g is new to your stock list. Tell me what you will sell it for. Tap Record to add it.",
+      "proposals": [
+        {
+          "summary": "Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale",
+          "amount": 8850,
+          "warnings": [
+            "Sugar 2 kg cost $2.10 this time, up from $2.05.",
+            "Peanut butter 375 g is new to your stock list. Tell me what you will sell it for."
+          ]
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: paid in ZiG",
+      "pass": false,
+      "ms": 2186,
+      "cost": 0.00035172000000000003,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2186,
+          "tokensIn": 4062,
+          "tokensOut": 450,
+          "cost": 0.00035172000000000003
+        }
+      ],
+      "escalated": false,
+      "reply": "Live exchange rates are switched off on this copy (no TAVILY_API_KEY).",
+      "proposals": []
+    },
+    {
+      "run": 3,
+      "name": "day: two costs",
+      "pass": true,
+      "ms": 2248,
+      "cost": 0.00034872,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2248,
+          "tokensIn": 4012,
+          "tokensOut": 450,
+          "cost": 0.00034872
+        }
+      ],
+      "escalated": false,
+      "reply": "Recorded $5 electricity and $2 transport. Tap Record to save.",
+      "proposals": [
+        {
+          "summary": "Paid $5.00 for electricity",
+          "amount": 500,
+          "warnings": []
+        },
+        {
+          "summary": "Paid $2.00 for transport",
+          "amount": 200,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: customer pays back",
+      "pass": true,
+      "ms": 2233,
+      "cost": 0.00034548,
+      "models": [
+        "Nemotron 3.5 Lightning (router)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2232,
+          "tokensIn": 3958,
+          "tokensOut": 450,
+          "cost": 0.00034548
+        }
+      ],
+      "escalated": false,
+      "reply": "Baba Farai paid $4 cash. Tap Record to save.",
+      "proposals": [
+        {
+          "summary": "Baba Farai paid $4.00 in cash",
+          "amount": 400,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "day: restock question",
+      "pass": true,
+      "ms": 5273,
+      "cost": 0.0020881199999999997,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3.5 Super VL (analyst)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2190,
+          "tokensIn": 3847,
+          "tokensOut": 450,
+          "cost": 0.00033882
+        },
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "role": "analyst",
+          "ms": 3083,
+          "tokensIn": 1541,
+          "tokensOut": 1430,
+          "cost": 0.0017492999999999999
+        }
+      ],
+      "escalated": false,
+      "reply": "Restock Maize meal 10 kg because stock is 3 and reorder level is 3. Restock Eggs, tray of 30 because stock is 2 and reorder level is 2. Restock Candles, pack of 6 because stock is 3 and reorder level is 3. Slow sellers are Salt 1 kg with only 2 units sold in seven days, Rice 2 kg with 3 units, and Soft drink 2 L with 5 units. Consider ordering less of these next time.",
+      "proposals": []
+    },
+    {
+      "run": 3,
+      "name": "day: close",
+      "pass": true,
+      "ms": 5426,
+      "cost": 0.00392346,
+      "models": [
+        "Nemotron 3.5 Lightning (router)",
+        "Nemotron 3 Ultra (closer)"
+      ],
+      "calls": [
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "role": "router",
+          "ms": 2367,
+          "tokensIn": 3941,
+          "tokensOut": 450,
+          "cost": 0.00034446
+        },
+        {
+          "model": "Nemotron 3 Ultra",
+          "role": "closer",
+          "ms": 3059,
+          "tokensIn": 663,
+          "tokensOut": 972,
+          "cost": 0.003579
+        }
+      ],
+      "escalated": false,
+      "reply": "Today you sold $33.10 and after $7.00 running costs you made a $0.35 loss. The till is $2.00 short; the most likely causes are a mobile‑money sale recorded as cash and an expense paid from the till but not logged, so check the mobile‑money entries and cash‑out records. Reorder tomorrow: Candles (pack of 6), Eggs (tray of 30), Maize meal (10 kg).",
+      "proposals": [
+        {
+          "summary": "Till count $47.30: short by $2.00",
+          "amount": 200,
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

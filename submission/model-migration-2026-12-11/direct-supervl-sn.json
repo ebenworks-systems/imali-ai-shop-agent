@@ -1,0 +1,439 @@
+{
+  "when": "2026-12-10T20:15:33.525Z",
+  "arm": "supervl",
+  "lang": "sn",
+  "direct": true,
+  "runs": 20,
+  "closer": {
+    "id": "nvidia/Nemotron-3.5-Super-VL",
+    "label": "Nemotron 3.5 Super VL",
+    "price": [
+      0.3,
+      0.9
+    ],
+    "extra": {}
+  },
+  "message": "Ndavhara shop zvino. Ndaverenga $47.30 mu till.",
+  "rows": [
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 1,
+      "ms": 6124,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Ndakazara $33.10 ukuita pafa -$0.35 pamwe necost. Till iyo short ne$2.00. Zvakare zviri kuti $2.00 yekupfuura yakarwadzwa mu till, nechimanzi chakapera nguva yekushandisa cash. Check receipt yekupfuura nekurwirirana kwakashandisa cash. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 6105,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2216,
+      "closerCost": 0.0021939,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0021939
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 2,
+      "ms": 4293,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Sales yedu iyo ndiyo $33.10 ne profit pachoko -$0.35. Till iyo short ne $2.00. Zvizhinji zvino: kurira $12.70 kuna Mai Tendai yakazetedzwa nekashi asi haaparirwi, ne transport $2.00 yakapwa mu till asi haasarudziriwe. Check ledger ya Mai Tendai ne receipt yepayment ya transport. Order: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4293,
+      "closerTokensIn": 665,
+      "closerTokensOut": 1849,
+      "closerCost": 0.0018636000000000002,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0018636000000000002
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 3,
+      "ms": 4738,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Dzedzo twakavirira $33.10, pachigaro twakaripa $7.00, tiri pafevera nemari -$0.35. Till inotevera nemari $2.00. Zvakare: kredit yemai Tendai inobatisisirwa nekashi, uye mari ye transport $2.00 yakarwadzwa mu till asi haasarudzikwanirwe. Tinogara kurevera bure remari yekredit uye zvakadaro zvekupfuura. Dzinonzi kurega: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4737,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2030,
+      "closerCost": 0.0020265,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0020265
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 4,
+      "ms": 8301,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Shop yakapfuura ne rwendo yiri $33.10 uye pfungwa pachigaro -$0.35. Till inotora $2.00. Zvinoenderayo, transport ya $2.00 yakapinduka kurega mu till isingaperi record, noma chimbuka chetsoka yakararama. Tiri kudaira transport yakararama uye record ye till. Urite kurema: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 8301,
+      "closerTokensIn": 665,
+      "closerTokensOut": 3821,
+      "closerCost": 0.0036384,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0036384
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 5,
+      "ms": 4644,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Ndakazara $33.10, pafa -$0.35 pamwe ne zvakazara. Till inoshorova ne $2.00. Zvinoenda zvakare: mutungamiri we credit $12.70 ya Mai Tendai haipasipasi pamushandiri, ne pfungwa dze transport $2.00 yapararira mu till. Basa rakuita: tora kuraira kuregererwa rwe credit ne dze zvakaparirwa mu till. Kunonzi kurira: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4643,
+      "closerTokensIn": 665,
+      "closerTokensOut": 1970,
+      "closerCost": 0.0019725,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0019725
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 6,
+      "ms": 5434,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Soko rakakomana nekuronga $33.10, asi pafedha yedu yakaenda pachena ne-$0.35 pachigaro. Pfuma yekunzwa inotevera $2.00. Zvinogona kuti transport yepakati $2.00 yakapidwa pafedha, nekuronga Mai Tendai yakazetisedzwa kama kuti pachena pano. Tiri kucheckera rekodi ye transport, rekodi yeMai Tendai, nekurongana pafedha. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 5433,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2434,
+      "closerCost": 0.0023901,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0023901
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 7,
+      "ms": 4913,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Uziri hweduvi rwavo hwakasaruka $33.10 ne pfungwa pachina zvakakosha -$0.35, asi till inoratidza $2.00. Zvino zvakazorwa kuti $2.00 yepfuwa yepfananidzo ye transport yakapera mu till isingaperi record, nomu change yemunhu yakapera zvakanaka. Tinoda kucheck receipt ye transport ne kugadzira kuti till inotevera zvinomweya. Kusvikira mangwana tinoda kuorder Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4913,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2140,
+      "closerCost": 0.0021255,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0021255
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 8,
+      "ms": 6575,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Shop yakazara nemari yedu yavakashurwa, tasvika $33.10 zvakawanda asi pafupi pachikosto tiri ne -$0.35. Till inobva pachigadzira $2.00. Zvinoitika zvakanaka: $2.00 yepamutsvairo yakarwadziwa mu till isina kuperekwa, noma mari yemunhu yakazeteseka. Tiri kuti tichione resiti yepamutsvairo nechero chekugadzira mari. Tinogara kurega: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 6575,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2937,
+      "closerCost": 0.0028428000000000004,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0028428000000000004
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 9,
+      "ms": 5834,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Soko rakasaruka $33.10 uye rakapfura -$0.35 pachirwere kuti ravakidza mavhudzi. Till inobatidza $2.00. Zvinonzi zvino: transport ya $2.00 yakapirwa mari mu till isingazivikwi, nomu change yakapfanidza zvakare. Tinogara kurevera rekodi ye transport uye kuti mari yemusangano inotevera. Tinoda kuverenga: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 5833,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2605,
+      "closerCost": 0.002544,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.002544
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 10,
+      "ms": 5138,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Ndakazara nguva yedu, takazara $33.10 na pfuma ye -$0.35 pachikosto. Till inoshandira $2.00. Zvakare, transporti ye$2.00 yakapadzwa mu till isina kurerekwa noma mari yechange yakarwadzwa zvakanaka. Tora kuti uone resiti ye transporti ne rekodi ye mari yechange. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 5138,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2357,
+      "closerCost": 0.0023208,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0023208
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 11,
+      "ms": 4206,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Ndakazara $33.10 ukuita pafa -$0.35 pachena ne zvakazara. Till inotevera $2.00. Zvizhinji zvino zvakatadza: transport ye$2.00 yakarwadziwa mu till isingaziviwi, noma chimbudzi yachatsva yachandinwa. Tora kuti taperekane perekuda ne resiti ye transport ne zvakazara ye cash. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4205,
+      "closerTokensIn": 665,
+      "closerTokensOut": 1750,
+      "closerCost": 0.0017745,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0017745
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 12,
+      "ms": 4611,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Urave $33.10 uyo, pachoto pamwe ne mavhu, shop yakapfira $0.35. Till imi yashuka ne $2.00. Zvizhinji zvino: transporti ye$2.00 yaparidziwa mu till iyo yasarudzikirwe, mari yekuchanganya yaparwadzwa. Check receipt ye transporti ne mari yekuchanganya yepakustomer. Order: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4611,
+      "closerTokensIn": 665,
+      "closerTokensOut": 1898,
+      "closerCost": 0.0019077,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0019077
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 13,
+      "ms": 5707,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Zuva rako rakasaruka nemari yemurwedzera $33.10, asi pfungwa dzezuva rako yakarara -$0.35, kuti wakazotonga mari. Till inoita short ne$2.00. Zvakare zvikuru: transport ya$2.00 yakarwadziwa mu till isina kurerekedwa, noma chimboti chakazviitika nguva yekushandira mari. Tinonetsa kuchengeta resiti ye transport nokurwirira mari yekutengesa. Unogara kurega: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 5707,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2443,
+      "closerCost": 0.0023982,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0023982
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 14,
+      "ms": 6871,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Iri iwo iwaive nemurongo we$33.10 uye pafupi ne -$0.35 pafupi ne profit after costs. Till yashorwa ne$2.00. Zvinonzi zvakawanda: transport ye$2.00 yaparadzwa mu till uye haitadzikamirwi, uye credit sale ye$12.70 ku Mai Tendai yakarongwa asi harina mari yemari. Check transport payment uye credit sale record, uye check kuti havakari change yakatongwa zvakanaka. Reorder tomorrow: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 6871,
+      "closerTokensIn": 665,
+      "closerTokensOut": 3051,
+      "closerCost": 0.0029454,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0029454
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 15,
+      "ms": 5646,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Zuva raka tarurwa mari yemurwedzi $33.10, asi pfungwa dzezuva rakawa -$0.35. Till iyo inopfuura ne $2.00. Zvikuru zvino zvakawanda: transport ya $2.00 yakapfutirwa mu till yakasarudziwo, ne mobile money ya $8.10 yakatongwa nekuti yakaite kuti cash inotengesa. Check receipt ye transport ne record ye 09:20 sale. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 5646,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2542,
+      "closerCost": 0.0024873,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0024873
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 16,
+      "ms": 7000,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Rasimba rino rakafa $33.10 asi pafupi ne kostu yose tiri pamageji -$0.35. Till inonzi short ne $2.00. Zvizhinji zvino: transport ye$2.00 yakapidwa mu till yakasarudziwa kurekera, nomari ye cash ye$12.30 yakapandukwa zvakare. Tinogara kurekera mu bhuku re-till ne rekodi ye transport. Unofara kuorderera: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 7000,
+      "closerTokensIn": 665,
+      "closerTokensOut": 3208,
+      "closerCost": 0.0030867000000000004,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0030867000000000004
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 17,
+      "ms": 5758,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Sales yaka $33.10, profit after costs yaka -$0.35. Till inotevera $2.00. Zvizhinji zvakatadza: transport ye$2.00 yakapwa mu till isingaperi record, ne credit sale ye$12.70 ku Mai Tendai yakazetepwa asi hameno kafarirwa. Check receipt ye transport ne record ye till, noma ledger ye credit na mobile money confirmation. Reorder mazuva mangwana: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 5757,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2706,
+      "closerCost": 0.0026349,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0026349
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 18,
+      "ms": 4750,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Iri iwo iya re, uri pana ne $33.10 zvakawanda, asi pachena ne -$0.35 pachena ne zvakazotevera. Till inoratidza ne $2.00. Zvizhinji zvino: transporti ye$2.00 yakarwadziwa mu till yakasiyarwadzwa, mari yechange yakarirwa zvakanaka. Basa rako: tora kuchengetedza rekodi ye transporti, tora kuchengetedza mari yechange uye mobile money. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4750,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2037,
+      "closerCost": 0.0020328,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0020328
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 19,
+      "ms": 4357,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Shop yakatova nemakwara, urira rwavo rase $33.10 ne pfungwa dze makwara pachoko $-0.35. Till inotevera nemadhomu $2.00. Zvinonzi zvino zvakawanda: transport ya $2.00 yakapidwa mu till yakasarudzi kurekera, noma mari yekuchengeta yakatengiswa zvakanaka. Tora nzira kurekera transport yakatengwa ne mari yekuchengeta. Reorder: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 4357,
+      "closerTokensIn": 665,
+      "closerTokensOut": 1907,
+      "closerCost": 0.0019158,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0019158
+    },
+    {
+      "arm": "supervl",
+      "lang": "sn",
+      "run": 20,
+      "ms": 6119,
+      "answeredBy": "Nemotron 3.5 Super VL",
+      "till": {
+        "expected": 4930,
+        "counted": 4730,
+        "diff": -200
+      },
+      "reply": "Uziri hwedu hwakaenda zvakaipa nokuti twakarurama $33.10, twakaripa $7.00 zvakakostu, tiri pamenusinye -$0.35. Till inotevera -$2.00. Zvizhinji zvinoitika: $2.00 ye transport yakaripwa mu till isingaziviwi, kana mari yekuchinja yakazviitwa zvakanaka. Tinonzi tichinyorora receipt ye transport uye tichinzira mari yekuchinja. Reorder kusvikira mangwanani: Candles pack of 6, Eggs tray of 30, Maize meal 10 kg.",
+      "closerModelId": "nvidia/Nemotron-3.5-Super-VL",
+      "closerFinish": "stop",
+      "closerMs": 6115,
+      "closerTokensIn": 665,
+      "closerTokensOut": 2814,
+      "closerCost": 0.0027321,
+      "facts": "Owner's words: Ndavhara shop zvino. Ndaverenga $47.30 mu till.\nFacts: {\"till\":{\"expected\":\"$49.30\",\"counted\":\"$47.30\",\"difference\":\"-$2.00\",\"result\":\"short\"},\"today\":{\"day\":\"2026-10-23\",\"sales\":\"$33.10\",\"paid_in_cash\":\"$12.30\",\"paid_by_mobile_money\":\"$8.10\",\"on_credit\":\"$12.70\",\"cost_of_what_was_sold\":\"$26.45\",\"gross_profit\":\"$6.65\",\"running_costs\":\"$7.00\",\"profit_after_costs\":\"-$0.35\",\"collected_from_customers\":\"$4.00\",\"records_today\":7},\"low_stock\":[\"Candles, pack of 6: 3 left\",\"Eggs, tray of 30: 2 left\",\"Maize meal 10 kg: 3 left\"],\"records\":[{\"at\":\"09:00\",\"what\":\"Sold 3 × Bread loaf, 2 × Cooking oil 2 L in cash\",\"amount\":\"$12.30\"},{\"at\":\"09:20\",\"what\":\"Sold 1 × Eggs, tray of 30, 2 × Fresh milk 1 L by mobile money\",\"amount\":\"$8.10\"},{\"at\":\"09:40\",\"what\":\"Sold 2 × Sugar 2 kg, 1 × Maize meal 10 kg on credit to Mai Tendai\",\"amount\":\"$12.70\"},{\"at\":\"10:00\",\"what\":\"Stock in: 12 × Cooking oil 2 L, 10 × Sugar 2 kg, 24 × Bath soap, 6 × Peanut butter 375 g, on account with Kudzai Wholesale\",\"amount\":\"$88.50\"},{\"at\":\"10:20\",\"what\":\"Paid $5.00 for electricity\",\"amount\":\"$5.00\"},{\"at\":\"10:20\",\"what\":\"Paid $2.00 for transport\",\"amount\":\"$2.00\"},{\"at\":\"10:40\",\"what\":\"Baba Farai paid $4.00 in cash\",\"amount\":\"$4.00\"}]}",
+      "totalCost": 0.0027321
+    }
+  ]
+}
